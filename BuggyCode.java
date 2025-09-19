@@ -4,7 +4,7 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
-import java.time.LocalDateTime;
+import java.time.LocalateTime;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -21,7 +21,7 @@ public class BuggyCode {
     }
 
     static class BuggyCalculator {
-        private List<Double> history = new ArrayList<>();
+        private Listouble> history = new ArrayList<>();
         private double memory = 0;
 
         // Division by zero bug
@@ -65,7 +65,7 @@ public class BuggyCode {
     }
 
     static class BuggyDataProcessor {
-        private List<String> data = new ArrayList<>();
+        private List<Stringdata = new ArrayList<>();
         // Simulating mutable default argument with a static list
         private static List<String> sharedItems = new ArrayList<>();
 
